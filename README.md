@@ -105,8 +105,7 @@ Research trend visualization
 👨‍💻 Author
 Maheshwari Rewatkar
 
-Demo link : https://litreview-ai-smart-arxiv-exploration.onrender.com/
-
+Demo link : https://litreviewai-smart-arxiv-exploration.vercel.app/
 GitHub: https://github.com/Maheshwari2006
 📄 License
 This project is licensed under the MIT License.
